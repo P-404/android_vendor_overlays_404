@@ -227,6 +227,9 @@
         <item>device_personalization_services/NowPlaying__on_demand_retry_fingerprinter_install=true</item>
         <item>device_personalization_services/NowPlaying__youtube_export_enabled=true</item>
 
+        <!-- PCC: write ASI feature settings via Astrea, PCC UIDs lack WRITE_SECURE_SETTINGS -->
+        <item>device_personalization_services/PccNext__use_astrea_feature_setting_writer=true</item>
+
         <!-- Disable unused AiAi features -->
         <item>device_personalization_services/Attention__enabled=false</item>
         <item>device_personalization_services/Logging__enable_aiai_clearcut_logging=false</item>
