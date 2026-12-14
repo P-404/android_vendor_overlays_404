@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The 404 Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Show the vibrate icon in the status bar, as the silent one is: the QS header shows it
+         too, so the icons don't change as the header takes over from the status bar. -->
+    <integer name="def_statusBarVibrateIconEnabled">1</integer>
+</resources>
