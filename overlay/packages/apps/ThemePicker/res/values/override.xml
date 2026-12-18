@@ -16,7 +16,6 @@
      limitations under the License.
 -->
 <resources>
-    <string name="themes_stub_package" translatable="false">com.p404.customization</string>
     <!--Name of metadata in the main launcher Activity which values contains the authority
         corresponding to a ContentProvider in launcher to provide available grids and
         allow for changing them -->

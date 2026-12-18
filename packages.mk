@@ -16,8 +16,6 @@
 
 # 404 Packages
 PRODUCT_PACKAGES += \
-    P404ThemePickerOverlay \
-    P404ThemesStub \
     FontGoogleSansOverlay \
     FontPoppinsOverlay \
     FontWorkSansOverlay \
